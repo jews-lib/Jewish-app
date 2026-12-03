@@ -1,0 +1,812 @@
+[
+  {
+    "slug": "bereshit",
+    "name": "Bereshit",
+    "he": "בראשית",
+    "ref": "Genesis 1:1-6:8",
+    "book": "Genesis",
+    "bookHe": "בראשית",
+    "bookNumber": 1,
+    "tikkun": {
+      "startPage": 1,
+      "startLine": 1,
+      "endPage": 6,
+      "endLine": 31
+    }
+  },
+  {
+    "slug": "noach",
+    "name": "Noach",
+    "he": "נח",
+    "ref": "Genesis 6:9-11:32",
+    "book": "Genesis",
+    "bookHe": "בראשית",
+    "bookNumber": 1,
+    "tikkun": {
+      "startPage": 6,
+      "startLine": 32,
+      "endPage": 12,
+      "endLine": 8
+    }
+  },
+  {
+    "slug": "lech-lecha",
+    "name": "Lech-Lecha",
+    "he": "לך־לך",
+    "ref": "Genesis 12:1-17:27",
+    "book": "Genesis",
+    "bookHe": "בראשית",
+    "bookNumber": 1,
+    "tikkun": {
+      "startPage": 12,
+      "startLine": 10,
+      "endPage": 17,
+      "endLine": 6
+    }
+  },
+  {
+    "slug": "vayera",
+    "name": "Vayera",
+    "he": "וירא",
+    "ref": "Genesis 18:1-22:24",
+    "book": "Genesis",
+    "bookHe": "בראשית",
+    "bookNumber": 1,
+    "tikkun": {
+      "startPage": 17,
+      "startLine": 8,
+      "endPage": 23,
+      "endLine": 8
+    }
+  },
+  {
+    "slug": "chayei-sara",
+    "name": "Chayei Sara",
+    "he": "חיי שרה",
+    "ref": "Genesis 23:1-25:18",
+    "book": "Genesis",
+    "bookHe": "בראשית",
+    "bookNumber": 1,
+    "tikkun": {
+      "startPage": 23,
+      "startLine": 11,
+      "endPage": 27,
+      "endLine": 11
+    }
+  },
+  {
+    "slug": "toldot",
+    "name": "Toldot",
+    "he": "תולדות",
+    "ref": "Genesis 25:19-28:9",
+    "book": "Genesis",
+    "bookHe": "בראשית",
+    "bookNumber": 1,
+    "tikkun": {
+      "startPage": 27,
+      "startLine": 14,
+      "endPage": 31,
+      "endLine": 16
+    }
+  },
+  {
+    "slug": "vayetzei",
+    "name": "Vayetzei",
+    "he": "ויצא",
+    "ref": "Genesis 28:10-32:3",
+    "book": "Genesis",
+    "bookHe": "בראשית",
+    "bookNumber": 1,
+    "tikkun": {
+      "startPage": 31,
+      "startLine": 18,
+      "endPage": 36,
+      "endLine": 42
+    }
+  },
+  {
+    "slug": "vayishlach",
+    "name": "Vayishlach",
+    "he": "וישלח",
+    "ref": "Genesis 32:4-36:43",
+    "book": "Genesis",
+    "bookHe": "בראשית",
+    "bookNumber": 1,
+    "tikkun": {
+      "startPage": 37,
+      "startLine": 2,
+      "endPage": 42,
+      "endLine": 26
+    }
+  },
+  {
+    "slug": "vayeshev",
+    "name": "Vayeshev",
+    "he": "וישב",
+    "ref": "Genesis 37:1-40:23",
+    "book": "Genesis",
+    "bookHe": "בראשית",
+    "bookNumber": 1,
+    "tikkun": {
+      "startPage": 42,
+      "startLine": 29,
+      "endPage": 47,
+      "endLine": 7
+    }
+  },
+  {
+    "slug": "miketz",
+    "name": "Miketz",
+    "he": "מקץ",
+    "ref": "Genesis 41:1-44:17",
+    "book": "Genesis",
+    "bookHe": "בראשית",
+    "bookNumber": 1,
+    "tikkun": {
+      "startPage": 47,
+      "startLine": 9,
+      "endPage": 53,
+      "endLine": 9
+    }
+  },
+  {
+    "slug": "vayigash",
+    "name": "Vayigash",
+    "he": "ויגש",
+    "ref": "Genesis 44:18-47:27",
+    "book": "Genesis",
+    "bookHe": "בראשית",
+    "bookNumber": 1,
+    "tikkun": {
+      "startPage": 53,
+      "startLine": 11,
+      "endPage": 57,
+      "endLine": 20
+    }
+  },
+  {
+    "slug": "vayechi",
+    "name": "Vayechi",
+    "he": "ויחי",
+    "ref": "Genesis 47:28-50:26",
+    "book": "Genesis",
+    "bookHe": "בראשית",
+    "bookNumber": 1,
+    "tikkun": {
+      "startPage": 57,
+      "startLine": 21,
+      "endPage": 60,
+      "endLine": 42
+    }
+  },
+  {
+    "slug": "shemot",
+    "name": "Shemot",
+    "he": "שמות",
+    "ref": "Exodus 1:1-6:1",
+    "book": "Exodus",
+    "bookHe": "שמות",
+    "bookNumber": 2,
+    "tikkun": {
+      "startPage": 61,
+      "startLine": 7,
+      "endPage": 66,
+      "endLine": 9
+    }
+  },
+  {
+    "slug": "vaera",
+    "name": "Vaera",
+    "he": "וארא",
+    "ref": "Exodus 6:2-9:35",
+    "book": "Exodus",
+    "bookHe": "שמות",
+    "bookNumber": 2,
+    "tikkun": {
+      "startPage": 66,
+      "startLine": 11,
+      "endPage": 71,
+      "endLine": 21
+    }
+  },
+  {
+    "slug": "bo",
+    "name": "Bo",
+    "he": "בא",
+    "ref": "Exodus 10:1-13:16",
+    "book": "Exodus",
+    "bookHe": "שמות",
+    "bookNumber": 2,
+    "tikkun": {
+      "startPage": 71,
+      "startLine": 23,
+      "endPage": 76,
+      "endLine": 16
+    }
+  },
+  {
+    "slug": "beshalach",
+    "name": "Beshalach",
+    "he": "בשלח",
+    "ref": "Exodus 13:17-17:16",
+    "book": "Exodus",
+    "bookHe": "שמות",
+    "bookNumber": 2,
+    "tikkun": {
+      "startPage": 76,
+      "startLine": 18,
+      "endPage": 81,
+      "endLine": 22
+    }
+  },
+  {
+    "slug": "yitro",
+    "name": "Yitro",
+    "he": "יתרו",
+    "ref": "Exodus 18:1-20:23",
+    "book": "Exodus",
+    "bookHe": "שמות",
+    "bookNumber": 2,
+    "tikkun": {
+      "startPage": 81,
+      "startLine": 24,
+      "endPage": 84,
+      "endLine": 34
+    }
+  },
+  {
+    "slug": "mishpatim",
+    "name": "Mishpatim",
+    "he": "משפטים",
+    "ref": "Exodus 21:1-24:18",
+    "book": "Exodus",
+    "bookHe": "שמות",
+    "bookNumber": 2,
+    "tikkun": {
+      "startPage": 84,
+      "startLine": 36,
+      "endPage": 89,
+      "endLine": 9
+    }
+  },
+  {
+    "slug": "terumah",
+    "name": "Terumah",
+    "he": "תרומה",
+    "ref": "Exodus 25:1-27:19",
+    "book": "Exodus",
+    "bookHe": "שמות",
+    "bookNumber": 2,
+    "tikkun": {
+      "startPage": 89,
+      "startLine": 11,
+      "endPage": 92,
+      "endLine": 38
+    }
+  },
+  {
+    "slug": "tetzaveh",
+    "name": "Tetzaveh",
+    "he": "תצוה",
+    "ref": "Exodus 27:20-30:10",
+    "book": "Exodus",
+    "bookHe": "שמות",
+    "bookNumber": 2,
+    "tikkun": {
+      "startPage": 92,
+      "startLine": 39,
+      "endPage": 97,
+      "endLine": 5
+    }
+  },
+  {
+    "slug": "ki-tisa",
+    "name": "Ki Tisa",
+    "he": "כי תשא",
+    "ref": "Exodus 30:11-34:35",
+    "book": "Exodus",
+    "bookHe": "שמות",
+    "bookNumber": 2,
+    "tikkun": {
+      "startPage": 97,
+      "startLine": 9,
+      "endPage": 102,
+      "endLine": 41
+    }
+  },
+  {
+    "slug": "vayakhel",
+    "name": "Vayakhel",
+    "he": "ויקהל",
+    "ref": "Exodus 35:1-38:20",
+    "book": "Exodus",
+    "bookHe": "שמות",
+    "bookNumber": 2,
+    "tikkun": {
+      "startPage": 103,
+      "startLine": 2,
+      "endPage": 108,
+      "endLine": 2
+    }
+  },
+  {
+    "slug": "pekudei",
+    "name": "Pekudei",
+    "he": "פקודי",
+    "ref": "Exodus 38:21-40:38",
+    "book": "Exodus",
+    "bookHe": "שמות",
+    "bookNumber": 2,
+    "tikkun": {
+      "startPage": 108,
+      "startLine": 3,
+      "endPage": 111,
+      "endLine": 34
+    }
+  },
+  {
+    "slug": "vayikra",
+    "name": "Vayikra",
+    "he": "ויקרא",
+    "ref": "Leviticus 1:1-5:26",
+    "book": "Leviticus",
+    "bookHe": "ויקרא",
+    "bookNumber": 3,
+    "tikkun": {
+      "startPage": 111,
+      "startLine": 41,
+      "endPage": 117,
+      "endLine": 1
+    }
+  },
+  {
+    "slug": "tzav",
+    "name": "Tzav",
+    "he": "צו",
+    "ref": "Leviticus 6:1-8:36",
+    "book": "Leviticus",
+    "bookHe": "ויקרא",
+    "bookNumber": 3,
+    "tikkun": {
+      "startPage": 117,
+      "startLine": 3,
+      "endPage": 121,
+      "endLine": 3
+    }
+  },
+  {
+    "slug": "shmini",
+    "name": "Shmini",
+    "he": "שמיני",
+    "ref": "Leviticus 9:1-11:47",
+    "book": "Leviticus",
+    "bookHe": "ויקרא",
+    "bookNumber": 3,
+    "tikkun": {
+      "startPage": 121,
+      "startLine": 4,
+      "endPage": 124,
+      "endLine": 34
+    }
+  },
+  {
+    "slug": "tazria",
+    "name": "Tazria",
+    "he": "תזריע",
+    "ref": "Leviticus 12:1-13:59",
+    "book": "Leviticus",
+    "bookHe": "ויקרא",
+    "bookNumber": 3,
+    "tikkun": {
+      "startPage": 124,
+      "startLine": 36,
+      "endPage": 127,
+      "endLine": 35
+    }
+  },
+  {
+    "slug": "metzora",
+    "name": "Metzora",
+    "he": "מצרע",
+    "ref": "Leviticus 14:1-15:33",
+    "book": "Leviticus",
+    "bookHe": "ויקרא",
+    "bookNumber": 3,
+    "tikkun": {
+      "startPage": 127,
+      "startLine": 38,
+      "endPage": 131,
+      "endLine": 26
+    }
+  },
+  {
+    "slug": "achrei-mot",
+    "name": "Achrei Mot",
+    "he": "אחרי מות",
+    "ref": "Leviticus 16:1-18:30",
+    "book": "Leviticus",
+    "bookHe": "ויקרא",
+    "bookNumber": 3,
+    "tikkun": {
+      "startPage": 131,
+      "startLine": 29,
+      "endPage": 135,
+      "endLine": 12
+    }
+  },
+  {
+    "slug": "kedoshim",
+    "name": "Kedoshim",
+    "he": "קדושים",
+    "ref": "Leviticus 19:1-20:27",
+    "book": "Leviticus",
+    "bookHe": "ויקרא",
+    "bookNumber": 3,
+    "tikkun": {
+      "startPage": 135,
+      "startLine": 15,
+      "endPage": 137,
+      "endLine": 37
+    }
+  },
+  {
+    "slug": "emor",
+    "name": "Emor",
+    "he": "אמור",
+    "ref": "Leviticus 21:1-24:23",
+    "book": "Leviticus",
+    "bookHe": "ויקרא",
+    "bookNumber": 3,
+    "tikkun": {
+      "startPage": 137,
+      "startLine": 40,
+      "endPage": 142,
+      "endLine": 41
+    }
+  },
+  {
+    "slug": "behar",
+    "name": "Behar",
+    "he": "בהר",
+    "ref": "Leviticus 25:1-26:2",
+    "book": "Leviticus",
+    "bookHe": "ויקרא",
+    "bookNumber": 3,
+    "tikkun": {
+      "startPage": 143,
+      "startLine": 3,
+      "endPage": 145,
+      "endLine": 16
+    }
+  },
+  {
+    "slug": "bechukotai",
+    "name": "Bechukotai",
+    "he": "בחוקתי",
+    "ref": "Leviticus 26:3-27:34",
+    "book": "Leviticus",
+    "bookHe": "ויקרא",
+    "bookNumber": 3,
+    "tikkun": {
+      "startPage": 145,
+      "startLine": 18,
+      "endPage": 148,
+      "endLine": 21
+    }
+  },
+  {
+    "slug": "bamidbar",
+    "name": "Bamidbar",
+    "he": "במדבר",
+    "ref": "Numbers 1:1-4:20",
+    "book": "Numbers",
+    "bookHe": "במדבר",
+    "bookNumber": 4,
+    "tikkun": {
+      "startPage": 148,
+      "startLine": 28,
+      "endPage": 154,
+      "endLine": 36
+    }
+  },
+  {
+    "slug": "nasso",
+    "name": "Nasso",
+    "he": "נשא",
+    "ref": "Numbers 4:21-7:89",
+    "book": "Numbers",
+    "bookHe": "במדבר",
+    "bookNumber": 4,
+    "tikkun": {
+      "startPage": 154,
+      "startLine": 38,
+      "endPage": 162,
+      "endLine": 9
+    }
+  },
+  {
+    "slug": "behaalotcha",
+    "name": "Beha'alotcha",
+    "he": "בהעלותך",
+    "ref": "Numbers 8:1-12:16",
+    "book": "Numbers",
+    "bookHe": "במדבר",
+    "bookNumber": 4,
+    "tikkun": {
+      "startPage": 162,
+      "startLine": 13,
+      "endPage": 167,
+      "endLine": 41
+    }
+  },
+  {
+    "slug": "shlach",
+    "name": "Sh'lach",
+    "he": "שלח",
+    "ref": "Numbers 13:1-15:41",
+    "book": "Numbers",
+    "bookHe": "במדבר",
+    "bookNumber": 4,
+    "tikkun": {
+      "startPage": 168,
+      "startLine": 1,
+      "endPage": 172,
+      "endLine": 28
+    }
+  },
+  {
+    "slug": "korach",
+    "name": "Korach",
+    "he": "קרח",
+    "ref": "Numbers 16:1-18:32",
+    "book": "Numbers",
+    "bookHe": "במדבר",
+    "bookNumber": 4,
+    "tikkun": {
+      "startPage": 172,
+      "startLine": 31,
+      "endPage": 177,
+      "endLine": 2
+    }
+  },
+  {
+    "slug": "chukat",
+    "name": "Chukat",
+    "he": "חקת",
+    "ref": "Numbers 19:1-22:1",
+    "book": "Numbers",
+    "bookHe": "במדבר",
+    "bookNumber": 4,
+    "tikkun": {
+      "startPage": 177,
+      "startLine": 5,
+      "endPage": 180,
+      "endLine": 36
+    }
+  },
+  {
+    "slug": "balak",
+    "name": "Balak",
+    "he": "בלק",
+    "ref": "Numbers 22:2-25:9",
+    "book": "Numbers",
+    "bookHe": "במדבר",
+    "bookNumber": 4,
+    "tikkun": {
+      "startPage": 180,
+      "startLine": 38,
+      "endPage": 185,
+      "endLine": 4
+    }
+  },
+  {
+    "slug": "pinchas",
+    "name": "Pinchas",
+    "he": "פינחס",
+    "ref": "Numbers 25:10-30:1",
+    "book": "Numbers",
+    "bookHe": "במדבר",
+    "bookNumber": 4,
+    "tikkun": {
+      "startPage": 185,
+      "startLine": 6,
+      "endPage": 191,
+      "endLine": 32
+    }
+  },
+  {
+    "slug": "matot",
+    "name": "Matot",
+    "he": "מטות",
+    "ref": "Numbers 30:2-32:42",
+    "book": "Numbers",
+    "bookHe": "במדבר",
+    "bookNumber": 4,
+    "tikkun": {
+      "startPage": 191,
+      "startLine": 34,
+      "endPage": 196,
+      "endLine": 12
+    }
+  },
+  {
+    "slug": "masei",
+    "name": "Masei",
+    "he": "מסעי",
+    "ref": "Numbers 33:1-36:13",
+    "book": "Numbers",
+    "bookHe": "במדבר",
+    "bookNumber": 4,
+    "tikkun": {
+      "startPage": 196,
+      "startLine": 14,
+      "endPage": 200,
+      "endLine": 33
+    }
+  },
+  {
+    "slug": "devarim",
+    "name": "Devarim",
+    "he": "דברים",
+    "ref": "Deuteronomy 1:1-3:22",
+    "book": "Deuteronomy",
+    "bookHe": "דברים",
+    "bookNumber": 5,
+    "tikkun": {
+      "startPage": 200,
+      "startLine": 40,
+      "endPage": 205,
+      "endLine": 24
+    }
+  },
+  {
+    "slug": "vaetchanan",
+    "name": "Va'etchanan",
+    "he": "ואתחנן",
+    "ref": "Deuteronomy 3:23-7:11",
+    "book": "Deuteronomy",
+    "bookHe": "דברים",
+    "bookNumber": 5,
+    "tikkun": {
+      "startPage": 205,
+      "startLine": 25,
+      "endPage": 211,
+      "endLine": 21
+    }
+  },
+  {
+    "slug": "eikev",
+    "name": "Eikev",
+    "he": "עקב",
+    "ref": "Deuteronomy 7:12-11:25",
+    "book": "Deuteronomy",
+    "bookHe": "דברים",
+    "bookNumber": 5,
+    "tikkun": {
+      "startPage": 211,
+      "startLine": 23,
+      "endPage": 216,
+      "endLine": 42
+    }
+  },
+  {
+    "slug": "reeh",
+    "name": "Re'eh",
+    "he": "ראה",
+    "ref": "Deuteronomy 11:26-16:17",
+    "book": "Deuteronomy",
+    "bookHe": "דברים",
+    "bookNumber": 5,
+    "tikkun": {
+      "startPage": 217,
+      "startLine": 2,
+      "endPage": 223,
+      "endLine": 7
+    }
+  },
+  {
+    "slug": "shoftim",
+    "name": "Shoftim",
+    "he": "שופטים",
+    "ref": "Deuteronomy 16:18-21:9",
+    "book": "Deuteronomy",
+    "bookHe": "דברים",
+    "bookNumber": 5,
+    "tikkun": {
+      "startPage": 223,
+      "startLine": 8,
+      "endPage": 227,
+      "endLine": 30
+    }
+  },
+  {
+    "slug": "ki-teitzei",
+    "name": "Ki Teitzei",
+    "he": "כי תצא",
+    "ref": "Deuteronomy 21:10-25:19",
+    "book": "Deuteronomy",
+    "bookHe": "דברים",
+    "bookNumber": 5,
+    "tikkun": {
+      "startPage": 227,
+      "startLine": 32,
+      "endPage": 232,
+      "endLine": 31
+    }
+  },
+  {
+    "slug": "ki-tavo",
+    "name": "Ki Tavo",
+    "he": "כי תבוא",
+    "ref": "Deuteronomy 26:1-29:8",
+    "book": "Deuteronomy",
+    "bookHe": "דברים",
+    "bookNumber": 5,
+    "tikkun": {
+      "startPage": 232,
+      "startLine": 35,
+      "endPage": 238,
+      "endLine": 13
+    }
+  },
+  {
+    "slug": "nitzavim",
+    "name": "Nitzavim",
+    "he": "נצבים",
+    "ref": "Deuteronomy 29:9-30:20",
+    "book": "Deuteronomy",
+    "bookHe": "דברים",
+    "bookNumber": 5,
+    "tikkun": {
+      "startPage": 238,
+      "startLine": 16,
+      "endPage": 240,
+      "endLine": 14
+    }
+  },
+  {
+    "slug": "vayelech",
+    "name": "Vayelech",
+    "he": "וילך",
+    "ref": "Deuteronomy 31:1-31:30",
+    "book": "Deuteronomy",
+    "bookHe": "דברים",
+    "bookNumber": 5,
+    "tikkun": {
+      "startPage": 240,
+      "startLine": 19,
+      "endPage": 242,
+      "endLine": 5
+    }
+  },
+  {
+    "slug": "haazinu",
+    "name": "Ha'azinu",
+    "he": "האזינו",
+    "ref": "Deuteronomy 32:1-32:52",
+    "book": "Deuteronomy",
+    "bookHe": "דברים",
+    "bookNumber": 5,
+    "tikkun": {
+      "startPage": 242,
+      "startLine": 8,
+      "endPage": 244,
+      "endLine": 12
+    }
+  },
+  {
+    "slug": "vezot-haberakhah",
+    "name": "Vezot Haberakhah",
+    "he": "וזאת הברכה",
+    "ref": "Deuteronomy 33:1-34:12",
+    "book": "Deuteronomy",
+    "bookHe": "דברים",
+    "bookNumber": 5,
+    "tikkun": {
+      "startPage": 244,
+      "startLine": 15,
+      "endPage": 245,
+      "endLine": 40
+    }
+  }
+]

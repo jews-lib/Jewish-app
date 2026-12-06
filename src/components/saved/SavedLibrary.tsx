@@ -140,7 +140,7 @@ export function SavedLibrary() {
               className={cn(
                 "group flex items-center gap-3 rounded-2xl border bg-surface p-4 text-left transition-all duration-200",
                 tab === item.key
-                  ? "border-gold/45 bg-gold/[0.055] shadow-card"
+                  ? "border-gold/45 bg-gold/5.5 shadow-card"
                   : "border-line hover:border-gold/25"
               )}
             >
@@ -175,7 +175,7 @@ export function SavedLibrary() {
               className={cn(
                 "rounded-full px-3 py-1.5 text-xs font-medium transition",
                 tab === item.key
-                  ? "bg-ink text-background shadow-sm"
+                  ? "bg-ink text-background shadow-xs"
                   : "bg-surface2/60 text-muted hover:text-ink"
               )}
             >
@@ -281,7 +281,7 @@ export function SavedLibrary() {
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="chip text-[10px]">{note.category}</span>
                         {note.segment !== undefined && (
-                          <span className="text-[9px] font-semibold uppercase tracking-[0.1em] text-gold">
+                          <span className="text-[9px] font-semibold uppercase tracking-widest text-gold">
                             Segment {note.segment + 1}
                           </span>
                         )}
@@ -546,7 +546,7 @@ function BookmarkCard({
         </span>
         <Link
           href={savedHref(item.ref)}
-          className="text-[10px] font-semibold uppercase tracking-[0.1em] text-gold hover:text-ink"
+          className="text-[10px] font-semibold uppercase tracking-widest text-gold hover:text-ink"
         >
           Open →
         </Link>

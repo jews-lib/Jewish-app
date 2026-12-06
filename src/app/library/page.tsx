@@ -84,7 +84,7 @@ export default function LibraryPage() {
               href={`/library/${category.slug}`}
               className="group relative overflow-hidden rounded-3xl border border-line bg-surface p-6 transition-all duration-300 ease-silk hover:-translate-y-0.5 hover:border-gold/40 hover:shadow-lift sm:p-7"
             >
-              <div className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-gold/[0.045] transition-transform duration-500 group-hover:scale-125" />
+              <div className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-gold/4.5 transition-transform duration-500 group-hover:scale-125" />
               <div className="relative flex items-start justify-between gap-4">
                 <div>
                   <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-gold">

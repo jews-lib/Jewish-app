@@ -13,27 +13,27 @@ const serif = Cormorant_Garamond({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   style: ["normal", "italic"],
-  variable: "--font-serif",
+  variable: "--font-cormorant",
   display: "swap",
 });
 
 const sans = Inter({
   subsets: ["latin"],
-  variable: "--font-sans",
+  variable: "--font-inter",
   display: "swap",
 });
 
 const hebrew = Frank_Ruhl_Libre({
   subsets: ["hebrew", "latin"],
   weight: ["300", "400", "500", "600", "700"],
-  variable: "--font-hebrew",
+  variable: "--font-frank-ruhl",
   display: "swap",
 });
 
 const torah = Noto_Serif_Hebrew({
   subsets: ["hebrew"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-torah",
+  variable: "--font-noto-serif-hebrew",
   display: "swap",
 });
 

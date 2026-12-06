@@ -53,7 +53,7 @@ export function TikkunIndex({
             className={cn(
               "rounded-full px-3 py-1.5 text-xs font-medium transition",
               book === "all"
-                ? "bg-ink text-background shadow-sm"
+                ? "bg-ink text-background shadow-xs"
                 : "bg-surface2/60 text-muted hover:text-ink"
             )}
           >
@@ -67,7 +67,7 @@ export function TikkunIndex({
               className={cn(
                 "flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-medium transition",
                 book === group.number
-                  ? "bg-ink text-background shadow-sm"
+                  ? "bg-ink text-background shadow-xs"
                   : "bg-surface2/60 text-muted hover:text-ink"
               )}
             >
@@ -118,7 +118,7 @@ export function TikkunIndex({
                     className={cn(
                       "group flex items-center gap-3 rounded-xl border bg-surface px-4 py-3.5 transition-all duration-200 hover:-translate-y-0.5 hover:border-gold/40 hover:shadow-card",
                       isCurrent
-                        ? "border-gold/50 bg-gold/[0.06]"
+                        ? "border-gold/50 bg-gold/6"
                         : "border-line"
                     )}
                   >
@@ -139,7 +139,7 @@ export function TikkunIndex({
                           {parsha.name}
                         </span>
                         {isCurrent && (
-                          <span className="shrink-0 rounded-full bg-gold/15 px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-[0.1em] text-gold">
+                          <span className="shrink-0 rounded-full bg-gold/15 px-1.5 py-0.5 text-[8px] font-bold uppercase tracking-widest text-gold">
                             This week
                           </span>
                         )}
@@ -149,7 +149,7 @@ export function TikkunIndex({
                       </span>
                     </span>
                     <span className="shrink-0 text-right">
-                      <span className="block text-[9px] font-semibold uppercase tracking-[0.1em] text-muted">
+                      <span className="block text-[9px] font-semibold uppercase tracking-widest text-muted">
                         Page
                       </span>
                       <span className="block font-serif text-base font-semibold text-ink">

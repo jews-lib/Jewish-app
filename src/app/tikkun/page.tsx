@@ -93,7 +93,7 @@ export default async function TikkunPage() {
         }
       />
 
-      <section className="relative overflow-hidden rounded-[2rem] border border-line bg-ink p-6 text-background shadow-lift sm:p-9">
+      <section className="relative overflow-hidden rounded-4xl border border-line bg-ink p-6 text-background shadow-lift sm:p-9">
         <div className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border border-gold/20" />
         <div className="pointer-events-none absolute -bottom-24 left-1/4 h-64 w-64 rounded-full bg-gold/10 blur-3xl" />
         <div className="relative grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
@@ -141,7 +141,7 @@ export default async function TikkunPage() {
                       <span className="font-hebrew text-[11px] text-gold-soft">
                         {aliyahLabel({ standard: index + 1 })}
                       </span>
-                      <span className="max-w-[10rem] truncate">{aliyah}</span>
+                      <span className="max-w-40 truncate">{aliyah}</span>
                     </span>
                   ))}
                 </div>
@@ -189,7 +189,7 @@ export default async function TikkunPage() {
             ].map((stat) => (
               <div
                 key={stat.label}
-                className="rounded-2xl border border-background/12 bg-background/[0.045] p-4 backdrop-blur-sm"
+                className="rounded-2xl border border-background/12 bg-background/4.5 p-4 backdrop-blur-xs"
               >
                 <div className="font-serif text-3xl font-semibold text-background">
                   {stat.value}

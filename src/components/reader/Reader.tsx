@@ -180,7 +180,7 @@ export function Reader({ text }: { text: TextData }) {
                   className={cn(
                     "rounded-full px-2.5 py-1.5 text-[10px] font-semibold transition sm:px-3",
                     language === mode.value
-                      ? "bg-ink text-background shadow-sm"
+                      ? "bg-ink text-background shadow-xs"
                       : "text-muted hover:text-ink"
                   )}
                   aria-pressed={language === mode.value}
@@ -387,7 +387,7 @@ export function Reader({ text }: { text: TextData }) {
                     </div>
                   </div>
 
-                  <div className="absolute right-0.5 top-0.5 flex items-center gap-0.5 rounded-full border border-line bg-surface/95 px-1 py-0.5 opacity-0 shadow-sm transition group-hover:opacity-100 focus-within:opacity-100 max-sm:opacity-60">
+                  <div className="absolute right-0.5 top-0.5 flex items-center gap-0.5 rounded-full border border-line bg-surface/95 px-1 py-0.5 opacity-0 shadow-xs transition group-hover:opacity-100 focus-within:opacity-100 max-sm:opacity-60">
                     {COLOR_KEYS.map((color) => (
                       <button
                         key={color}

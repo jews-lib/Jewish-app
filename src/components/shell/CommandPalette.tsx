@@ -98,11 +98,11 @@ export function CommandPalette({
   };
 
   return (
-    <div className="fixed inset-0 z-[60] flex items-start justify-center px-4 pt-[8vh] sm:pt-[12vh]">
+    <div className="fixed inset-0 z-60 flex items-start justify-center px-4 pt-[8vh] sm:pt-[12vh]">
       <button
         type="button"
         aria-label="Close search"
-        className="absolute inset-0 bg-ink/40 backdrop-blur-sm"
+        className="absolute inset-0 bg-ink/40 backdrop-blur-xs"
         onClick={onClose}
       />
       <div className="relative w-full max-w-xl animate-fade-up overflow-hidden rounded-3xl border border-line bg-surface shadow-2xl">
@@ -119,7 +119,7 @@ export function CommandPalette({
             value={q}
             onChange={(event) => setQ(event.target.value)}
             placeholder="Search texts, books, and ideas…"
-            className="min-w-0 flex-1 bg-transparent text-[15px] text-ink placeholder:text-muted/70 focus:outline-none"
+            className="min-w-0 flex-1 bg-transparent text-[15px] text-ink placeholder:text-muted/70 focus:outline-hidden"
             aria-label="Search the library"
           />
           <button

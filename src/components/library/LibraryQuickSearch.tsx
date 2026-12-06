@@ -64,7 +64,7 @@ export function LibraryQuickSearch() {
           onChange={(event) => setQ(event.target.value)}
           onFocus={() => results.length > 0 && setOpen(true)}
           placeholder="Search 6,610 books by title…"
-          className="input h-12 pl-11 pr-11 text-[15px] shadow-sm"
+          className="input h-12 pl-11 pr-11 text-[15px] shadow-xs"
           aria-label="Search books by title"
         />
         {q && (

@@ -126,7 +126,7 @@ export default function DiscoverPage() {
         }
       />
 
-      <section className="relative overflow-hidden rounded-[2rem] border border-line bg-ink p-6 text-background shadow-lift sm:p-9">
+      <section className="relative overflow-hidden rounded-4xl border border-line bg-ink p-6 text-background shadow-lift sm:p-9">
         <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full border border-gold/20" />
         <div className="pointer-events-none absolute -bottom-28 left-1/3 h-64 w-64 rounded-full bg-gold/10 blur-3xl" />
         <div className="relative grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
@@ -152,7 +152,7 @@ export default function DiscoverPage() {
               <ArrowRight className="h-3 w-3" />
             </Link>
           </div>
-          <div className="rounded-2xl border border-background/15 bg-background/[0.045] p-5 backdrop-blur-sm">
+          <div className="rounded-2xl border border-background/15 bg-background/4.5 p-5 backdrop-blur-xs">
             <div className="text-[9px] font-semibold uppercase tracking-[0.18em] text-background/45">
               No plan? Start here.
             </div>

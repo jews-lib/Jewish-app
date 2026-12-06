@@ -362,7 +362,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <button
             type="button"
             aria-label="Close menu"
-            className="absolute inset-0 bg-ink/30 backdrop-blur-sm"
+            className="absolute inset-0 bg-ink/30 backdrop-blur-xs"
             onClick={() => setMobileOpen(false)}
           />
           <div className="absolute inset-y-0 left-0 flex w-[300px] max-w-[86vw] animate-fade-in flex-col overflow-y-auto bg-surface shadow-2xl">

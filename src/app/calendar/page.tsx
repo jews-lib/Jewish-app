@@ -174,7 +174,7 @@ export default async function CalendarPage({
         }
       />
 
-      <section className="relative overflow-hidden rounded-[2rem] border border-line bg-surface shadow-card">
+      <section className="relative overflow-hidden rounded-4xl border border-line bg-surface shadow-card">
         <div className="absolute inset-0 bg-hero-glow" />
         <div className="relative grid gap-8 p-6 sm:p-8 lg:grid-cols-[0.9fr_1.1fr] lg:p-10">
           <div className="flex flex-col justify-center">
@@ -232,7 +232,7 @@ export default async function CalendarPage({
                       <span className="font-hebrew text-[11px] text-gold-soft">
                         {aliyahLabel({ standard: index + 1 })}
                       </span>
-                      <span className="max-w-[8.5rem] truncate">{aliyah}</span>
+                      <span className="max-w-34 truncate">{aliyah}</span>
                     </Link>
                   ))}
                 </div>
@@ -411,7 +411,7 @@ export default async function CalendarPage({
                     {holidayEvents.slice(0, 2).map((event) => (
                       <div
                         key={event.title + event.date}
-                        className="truncate rounded bg-gold/10 px-1 py-0.5 text-[8px] font-medium leading-3 text-gold"
+                        className="truncate rounded-sm bg-gold/10 px-1 py-0.5 text-[8px] font-medium leading-3 text-gold"
                         title={event.title}
                       >
                         {event.title.replace(/^(Erev|Pesach|Shabbat)\s*/, "$1 ")}
@@ -421,7 +421,7 @@ export default async function CalendarPage({
                       otherEvents.slice(0, 1).map((event) => (
                         <div
                           key={event.title + event.date}
-                          className="truncate rounded bg-olive/10 px-1 py-0.5 text-[8px] leading-3 text-olive"
+                          className="truncate rounded-sm bg-olive/10 px-1 py-0.5 text-[8px] leading-3 text-olive"
                           title={event.title}
                         >
                           {event.title.replace("Parashat ", "")}

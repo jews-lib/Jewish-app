@@ -38,7 +38,7 @@ function highlight(text: string, query: string): React.ReactNode {
     matches.has(part.toLowerCase()) ? (
       <mark
         key={index}
-        className="rounded-sm bg-gold/20 px-0.5 text-ink"
+        className="rounded-xs bg-gold/20 px-0.5 text-ink"
       >
         {part}
       </mark>

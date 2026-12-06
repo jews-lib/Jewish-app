@@ -46,7 +46,7 @@ function Toggle({
       >
         <span
           className={cn(
-            "absolute top-0.5 h-5 w-5 rounded-full bg-white shadow-sm transition-transform",
+            "absolute top-0.5 h-5 w-5 rounded-full bg-white shadow-xs transition-transform",
             checked ? "translate-x-[22px]" : "translate-x-0.5"
           )}
         />
@@ -92,15 +92,15 @@ export function SettingsDrawer({
   if (!open) return null;
 
   return (
-    <div className="fixed inset-0 z-[60]">
+    <div className="fixed inset-0 z-60">
       <button
         type="button"
         aria-label="Close settings"
-        className="absolute inset-0 bg-ink/35 backdrop-blur-sm"
+        className="absolute inset-0 bg-ink/35 backdrop-blur-xs"
         onClick={onClose}
       />
       <aside className="absolute inset-y-0 right-0 flex w-full max-w-[400px] animate-fade-in flex-col overflow-y-auto bg-surface shadow-2xl">
-        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-line bg-surface/95 px-5 py-4 backdrop-blur">
+        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-line bg-surface/95 px-5 py-4 backdrop-blur-sm">
           <div>
             <div className="eyebrow">Preferences</div>
             <h2 className="mt-1 font-serif text-2xl font-semibold text-ink">Your reading room</h2>
@@ -179,7 +179,7 @@ export function SettingsDrawer({
                   className={cn(
                     "flex-1 rounded-lg px-3 py-2 text-xs font-medium transition",
                     settings.language === language.value
-                      ? "bg-ink text-background shadow-sm"
+                      ? "bg-ink text-background shadow-xs"
                       : "text-muted hover:text-ink"
                   )}
                 >

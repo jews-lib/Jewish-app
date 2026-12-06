@@ -109,9 +109,9 @@ export default async function HomePage() {
 
   return (
     <div className="space-y-14">
-      <section className="relative overflow-hidden rounded-[2rem] border border-line bg-surface shadow-card">
+      <section className="relative overflow-hidden rounded-4xl border border-line bg-surface shadow-card">
         <div className="absolute inset-0 bg-hero-glow" />
-        <div className="absolute inset-0 opacity-[0.35] [background-image:radial-gradient(rgb(var(--c-gold)/0.18)_0.7px,transparent_0.7px)] [background-size:22px_22px]" />
+        <div className="absolute inset-0 opacity-[0.35] bg-[radial-gradient(rgb(var(--c-gold)/0.18)_0.7px,transparent_0.7px)] bg-size-[22px_22px]" />
         <div className="relative grid gap-10 p-6 sm:p-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:p-12">
           <div className="flex flex-col justify-center">
             <div className="flex items-center gap-3">
@@ -144,7 +144,7 @@ export default async function HomePage() {
             </div>
           </div>
 
-          <div className="relative flex flex-col overflow-hidden rounded-[1.5rem] bg-ink p-6 text-background shadow-lift sm:p-7">
+          <div className="relative flex flex-col overflow-hidden rounded-3xl bg-ink p-6 text-background shadow-lift sm:p-7">
             <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full border border-gold/20" />
             <div className="pointer-events-none absolute -bottom-20 -left-12 h-48 w-48 rounded-full bg-gold/10 blur-2xl" />
             <div className="relative flex items-center justify-between gap-3">

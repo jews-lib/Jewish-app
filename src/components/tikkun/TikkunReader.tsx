@@ -221,7 +221,7 @@ export function TikkunReader({
                 value={pageInput}
                 onChange={(event) => setPageInput(event.target.value)}
                 inputMode="numeric"
-                className="w-10 rounded-md border border-line bg-surface2/60 px-1 py-1 text-center text-[11px] font-semibold text-ink focus:border-gold/60 focus:outline-none"
+                className="w-10 rounded-md border border-line bg-surface2/60 px-1 py-1 text-center text-[11px] font-semibold text-ink focus:border-gold/60 focus:outline-hidden"
                 aria-label="Tikkun page number"
               />
               <span className="text-[10px] text-muted">/ {totalPages}</span>
@@ -246,7 +246,7 @@ export function TikkunReader({
               className={cn(
                 "rounded-full px-2.5 py-1.5 font-hebrew text-[11px] transition",
                 mode === "kri"
-                  ? "bg-ink text-background shadow-sm"
+                  ? "bg-ink text-background shadow-xs"
                   : "text-muted hover:text-ink"
               )}
               aria-pressed={mode === "kri"}
@@ -260,7 +260,7 @@ export function TikkunReader({
               className={cn(
                 "rounded-full px-2.5 py-1.5 font-hebrew text-[11px] transition",
                 mode === "ketiv"
-                  ? "bg-ink text-background shadow-sm"
+                  ? "bg-ink text-background shadow-xs"
                   : "text-muted hover:text-ink"
               )}
               aria-pressed={mode === "ketiv"}
@@ -351,7 +351,7 @@ export function TikkunReader({
             <Link
               key={span.slug}
               href={`/tikkun/${span.startsHere ? page : span.startPage}?parsha=${span.slug}#tikkun-line-${span.startLine}`}
-              className="group flex items-center gap-2 rounded-full border border-gold/25 bg-gold/[0.06] px-3 py-1.5 text-[11px] text-muted transition hover:border-gold/50 hover:text-ink"
+              className="group flex items-center gap-2 rounded-full border border-gold/25 bg-gold/6 px-3 py-1.5 text-[11px] text-muted transition hover:border-gold/50 hover:text-ink"
               title={`Read ${span.name} from its beginning`}
             >
               <span className="font-hebrew text-sm text-gold" dir="rtl">
@@ -417,7 +417,7 @@ export function TikkunReader({
                   <div
                     className={cn(
                       "group flex items-start gap-2 rounded-md px-1 transition-colors sm:gap-3",
-                      span && "bg-[#a07c42]/[0.055]",
+                      span && "bg-[#a07c42]/5.5",
                       !span && lineNumber % 2 === 0 && "bg-[#241f17]/[0.012]"
                     )}
                   >

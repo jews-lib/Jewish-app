@@ -27,7 +27,7 @@ and [The Mercava](https://www.themercava.com/app/).
 ## Stack
 
 - Next.js 16 (App Router) and React 19
-- TypeScript and Tailwind CSS 3
+- TypeScript and Tailwind CSS 4
 - Sefaria’s open API for texts, calendar, search, and shapes
 - Hebcal for holiday and month data
 - tikkun.io page JSON for the tikkun layout

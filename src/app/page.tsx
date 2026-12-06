@@ -10,12 +10,9 @@ import {
 } from "lucide-react";
 import { getCalendar } from "@/lib/sefaria";
 import { getLibrary, getLibraryStats } from "@/lib/library";
-import { LEARNING_PATHS, quoteForDate } from "@/lib/recommendations";
+import { quoteForDate } from "@/lib/recommendations";
 import { aliyahLabel } from "@/lib/text";
-import { cn } from "@/lib/cn";
-import { ContinueReading } from "@/components/home/ContinueReading";
 import { Recommendations } from "@/components/home/Recommendations";
-import { SectionHeading } from "@/components/ui/SectionHeading";
 import { HebrewDate } from "@/components/HebrewDate";
 import parshiyot from "@/data/parshiyot.json";
 import type { CalendarData, CalendarItem } from "@/lib/types";
@@ -110,9 +107,6 @@ export default async function HomePage() {
   const tikkunHref = parshaInfo
     ? `/tikkun?parsha=${parshaInfo.slug}`
     : "/tikkun";
-
-  const topCategories = library.slice(0, 8);
-  const accents = ["bg-gold", "bg-olive", "bg-wine", "bg-blue", "bg-gold", "bg-olive", "bg-wine", "bg-blue"];
 
   return (
     <div className="space-y-14">
@@ -305,108 +299,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <div className="grid gap-10 xl:grid-cols-[1.05fr_0.95fr]">
-        <ContinueReading />
-        <Recommendations />
-      </div>
-
-      <section>
-        <SectionHeading
-          eyebrow="The library"
-          title="Every shelf, open"
-          description="From the five books of Moses to the responsa of the modern era — browse by category or follow a path."
-          action={{ href: "/library", label: "Browse all" }}
-        />
-        <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {topCategories.map((category, index) => {
-            const sampleBooks =
-              category.books.length > 0
-                ? category.books
-                : category.children.flatMap((child) => child.books);
-            return (
-              <Link
-                key={category.slug}
-                href={`/library/${category.slug}`}
-                className="group flex flex-col rounded-2xl border border-line bg-surface p-5 transition-all duration-300 ease-silk hover:-translate-y-0.5 hover:border-gold/40 hover:shadow-lift"
-              >
-                <div className="flex items-start justify-between gap-2">
-                  <span className="font-hebrew text-base text-muted" dir="rtl">
-                    {category.heTitle}
-                  </span>
-                  <span
-                    className={cn(
-                      "mt-1 h-2 w-2 rounded-full opacity-70",
-                      accents[index % accents.length]
-                    )}
-                  />
-                </div>
-                <h3 className="mt-3 font-serif text-xl font-semibold text-ink">
-                  {category.title}
-                </h3>
-                <div className="mt-1 text-[11px] font-medium uppercase tracking-[0.12em] text-muted">
-                  {category.count.toLocaleString()} books
-                </div>
-                <div className="mt-4 flex flex-wrap gap-1.5">
-                  {sampleBooks.slice(0, 2).map((book) => (
-                    <span
-                      key={book.title}
-                      className="max-w-full truncate rounded-full bg-surface2/70 px-2.5 py-1 text-[10px] text-muted"
-                    >
-                      {book.title}
-                    </span>
-                  ))}
-                </div>
-                <div className="mt-auto flex items-center gap-1 pt-5 text-[11px] font-medium text-muted transition group-hover:text-gold">
-                  Explore
-                  <ArrowRight className="h-3 w-3" />
-                </div>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
-      <section>
-        <SectionHeading
-          eyebrow="A way in"
-          title="Learning paths"
-          description="Seven-day journeys through a book, a theme, or a practice. Start anywhere."
-          action={{ href: "/discover", label: "All paths" }}
-        />
-        <div className="mt-5 grid gap-3 md:grid-cols-3">
-          {LEARNING_PATHS.slice(0, 3).map((path) => (
-            <div key={path.id} className="flex flex-col rounded-2xl border border-line bg-surface p-5">
-              <div className="flex items-center justify-between">
-                <span className="eyebrow">{path.days.length} days</span>
-                <span className="font-hebrew text-sm text-muted" dir="rtl">
-                  {path.he}
-                </span>
-              </div>
-              <h3 className="mt-3 font-serif text-xl font-semibold text-ink">{path.title}</h3>
-              <p className="mt-2 text-xs leading-5 text-muted">{path.description}</p>
-              <div className="mt-4 flex flex-wrap gap-1.5">
-                {path.days.map((day, index) => (
-                  <Link
-                    key={day.ref}
-                    href={`/read/${encodeURIComponent(day.ref)}`}
-                    title={`${day.label}: ${day.ref}`}
-                    className="flex h-7 w-7 items-center justify-center rounded-full border border-line text-[10px] font-semibold text-muted transition hover:border-gold/50 hover:bg-gold/10 hover:text-ink"
-                  >
-                    {index + 1}
-                  </Link>
-                ))}
-              </div>
-              <Link
-                href={`/read/${encodeURIComponent(path.days[0].ref)}`}
-                className="mt-4 inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-gold hover:text-ink"
-              >
-                Begin the path
-                <ArrowRight className="h-3 w-3" />
-              </Link>
-            </div>
-          ))}
-        </div>
-      </section>
+      <Recommendations />
 
       <footer className="flex flex-col items-center justify-between gap-3 border-t border-line pt-6 text-[11px] text-muted sm:flex-row">
         <span>

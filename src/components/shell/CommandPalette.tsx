@@ -26,7 +26,6 @@ interface PaletteBook {
 const QUICK_LINKS = [
   { href: "/library", label: "Browse the library", he: "ספרייה" },
   { href: "/tikkun", label: "Open the tikkun", he: "תיקון" },
-  { href: "/study", label: "Study with a partner", he: "חברותא" },
   { href: "/calendar", label: "Today's learning", he: "היום" },
   { href: "/discover", label: "Discover something new", he: "גילוי" },
 ];

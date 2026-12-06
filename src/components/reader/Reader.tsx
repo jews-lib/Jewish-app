@@ -12,7 +12,6 @@ import {
   Plus,
   Printer,
   StickyNote,
-  Users,
 } from "lucide-react";
 import { cn } from "@/lib/cn";
 import {
@@ -149,13 +148,6 @@ export function Reader({ text }: { text: TextData }) {
                 </span>
               )}
             </button>
-            <Link
-              href={`/study?a=${encodeURIComponent(text.ref)}`}
-              className="btn-ghost"
-            >
-              <Users className="h-4 w-4" />
-              Chavruta
-            </Link>
             <button
               type="button"
               className="btn-icon"

@@ -32,13 +32,6 @@ import { EmptyState } from "@/components/ui/EmptyState";
 type Tab = "bookmarks" | "notes" | "highlights" | "history";
 
 function savedHref(ref: string): string {
-  if (ref.startsWith("Chavruta: ")) {
-    const pair = ref.slice("Chavruta: ".length);
-    const [a, b] = pair.split(" | ");
-    if (a && b) {
-      return `/study?a=${encodeURIComponent(a)}&b=${encodeURIComponent(b)}`;
-    }
-  }
   return `/read/${encodeURIComponent(ref)}`;
 }
 
@@ -266,7 +259,7 @@ export function SavedLibrary() {
               description={
                 q
                   ? "Try a different filter."
-                  : "Notes you add in the reader — or in the chavruta — appear here."
+                  : "Notes you add in the reader appear here."
               }
               action={
                 !q ? (

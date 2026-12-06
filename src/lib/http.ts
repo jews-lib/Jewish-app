@@ -15,10 +15,6 @@ export function apiError(error: unknown) {
   );
 }
 
-export const TEXT_CACHE = {
-  "Cache-Control": "public, s-maxage=86400, stale-while-revalidate=604800",
-};
-
 export const SEARCH_CACHE = {
   "Cache-Control": "public, s-maxage=300, stale-while-revalidate=3600",
 };

@@ -1,8 +1,8 @@
 # Otzar · אוצר
 
 A living Jewish library for learning and connection. Otzar brings Tanakh, Talmud,
-a faithful tikkun, daily learning, and chavruta study into one quiet place —
-inspired by [Sefaria](https://www.sefaria.org.il), [tikkun.io](https://tikkun.io),
+a faithful tikkun, and daily learning into one quiet place — inspired by
+[Sefaria](https://www.sefaria.org.il), [tikkun.io](https://tikkun.io),
 and [The Mercava](https://www.themercava.com/app/).
 
 ## What’s inside
@@ -15,8 +15,6 @@ and [The Mercava](https://www.themercava.com/app/).
   teamim toggles, font sizing, per-verse highlights and notes, and bookmarks.
 - **Tikkun** — all 245 tikkun pages, the 54 parshiyot, aliyah markers, ketiv/kri,
   nikkud/teamim, wrap and sizing controls, keyboard page navigation, and print.
-- **Chavruta** — two independent panes, each with its own reference, language,
-  and nikkud settings; swap, share, save a pair, and keep shared notes.
 - **Search** — Sefaria search with query highlighting, suggestions, recent
   searches, and pagination.
 - **Saved** — bookmarks, notes, highlights, and reading history in one private
@@ -66,8 +64,8 @@ index and expects a local tikkun.io source checkout at
 ## Privacy
 
 Everything personal lives in this browser under `otzar:*` keys: bookmarks,
-notes, highlights, history, searches, settings, and chavruta notes. Clearing
-site data clears the library; export from **Saved** first if you want a copy.
+notes, highlights, history, searches, and settings. Clearing site data clears
+the library; export from **Saved** first if you want a copy.
 
 ## Attribution
 

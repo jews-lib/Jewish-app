@@ -15,7 +15,6 @@ import {
   Settings2,
   ScrollText,
   Sun,
-  Users,
   X,
   type LucideIcon,
 } from "lucide-react";
@@ -40,12 +39,11 @@ interface NavItem {
 
 const NAV_GROUPS: Array<{ title: string; items: NavItem[] }> = [
   {
-    title: "Study",
+    title: "Learn",
     items: [
       { href: "/", label: "Home", he: "בית", icon: Home, exact: true },
       { href: "/library", label: "Library", he: "ספרייה", icon: LibraryBig },
       { href: "/search", label: "Search", he: "חיפוש", icon: Search },
-      { href: "/study", label: "Chavruta", he: "חברותא", icon: Users },
     ],
   },
   {

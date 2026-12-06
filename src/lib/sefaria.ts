@@ -373,29 +373,3 @@ export async function getShape(title: string): Promise<BookShape | null> {
     return null;
   }
 }
-
-export interface NameCompletion {
-  title: string;
-  key: string;
-  type: string;
-}
-
-export async function getNameCompletions(query: string): Promise<NameCompletion[]> {
-  const q = query.trim();
-  if (q.length < 2) return [];
-  try {
-    const json = await fetchJson<{
-      completion_objects?: Array<{ title?: string; key?: string; type?: string }>;
-    }>(`/api/name/${encodeURIComponent(q)}`, 86_400);
-    return (json.completion_objects || [])
-      .filter((item) => item.type === "ref" && item.title)
-      .slice(0, 8)
-      .map((item) => ({
-        title: item.title as string,
-        key: item.key || item.title || "",
-        type: item.type || "ref",
-      }));
-  } catch {
-    return [];
-  }
-}

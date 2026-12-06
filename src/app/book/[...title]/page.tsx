@@ -7,7 +7,6 @@ import {
   ExternalLink,
   Layers,
   ScrollText,
-  Users,
 } from "lucide-react";
 import { findBookByTitle, findCategoryBySlug } from "@/lib/library";
 import { getShape } from "@/lib/sefaria";
@@ -140,10 +139,6 @@ export default async function BookPage({
               heRef={book.heTitle}
               category={book.topCategory}
             />
-            <Link href="/study" className="btn-ghost">
-              <Users className="h-4 w-4" />
-              Chavruta
-            </Link>
           </>
         }
       />
@@ -260,15 +255,6 @@ export default async function BookPage({
                 <Link href={searchHref} className="nav-link bg-surface2/50">
                   <BookOpen className="h-4 w-4 text-gold" />
                   Find a section
-                </Link>
-              )}
-              {startRef && (
-                <Link
-                  href={`/study?a=${encodeURIComponent(startRef)}`}
-                  className="nav-link bg-surface2/50"
-                >
-                  <Users className="h-4 w-4 text-gold" />
-                  Study side by side
                 </Link>
               )}
               {book.topCategory === "Tanakh" && (

@@ -12,7 +12,6 @@ import {
   ScrollText,
   Sparkles,
   Sun,
-  Users,
 } from "lucide-react";
 import {
   COLLECTIONS,
@@ -120,16 +119,10 @@ export default function DiscoverPage() {
         heTitle="צא ולמד"
         description="Curated collections, seven-day paths, and a few unexpected doors. Discovery here is not a feed — it is a shelf you can walk along."
         actions={
-          <>
-            <Link href="/library" className="btn-ghost">
-              <BookOpen className="h-4 w-4" />
-              Browse everything
-            </Link>
-            <Link href="/study" className="btn-primary">
-              <Users className="h-4 w-4" />
-              Study with a partner
-            </Link>
-          </>
+          <Link href="/library" className="btn-ghost">
+            <BookOpen className="h-4 w-4" />
+            Browse everything
+          </Link>
         }
       />
 
@@ -362,9 +355,8 @@ export default function DiscoverPage() {
               Save a page. Keep a question.
             </h2>
             <p className="mt-2 max-w-xl text-sm leading-6 text-muted">
-              Bookmark a text, highlight a line, write a note, or set two sources
-              side by side. Everything stays in your browser — no account, no
-              feed, no noise.
+              Bookmark a text, highlight a line, or write a note. Everything
+              stays in your browser — no account, no feed, no noise.
             </p>
           </div>
           <div className="flex flex-wrap gap-2 md:justify-end">

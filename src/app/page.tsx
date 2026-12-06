@@ -5,7 +5,6 @@ import {
   BookOpen,
   CalendarDays,
   ChevronRight,
-  LibraryBig,
   ScrollText,
   Sparkles,
 } from "lucide-react";
@@ -26,7 +25,7 @@ export const revalidate = 1800;
 export const metadata = {
   title: "A living Jewish library",
   description:
-    "Read Tanakh and Talmud; open the tikkun; learn with a chavruta; and follow the daily page — all in one quiet place.",
+    "Read Tanakh and Talmud; open the tikkun; follow the daily page; and discover something new — all in one quiet place.",
 };
 
 function Stat({ value, label }: { value: string; label: string }) {
@@ -132,7 +131,7 @@ export default async function HomePage() {
             </h1>
             <p className="mt-5 max-w-lg text-sm leading-6 text-muted sm:text-base">
               Tanakh and Talmud; a faithful tikkun; daily learning; and a
-              chavruta beside you. One quiet place to open the page.
+              library that rewards returning. One quiet place to open the page.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link href="/library" className="btn-primary">
@@ -148,7 +147,7 @@ export default async function HomePage() {
               <Stat value={stats.books.toLocaleString()} label="books" />
               <Stat value={`${stats.tikkunPages}`} label="tikkun pages" />
               <Stat value={`${stats.parshiyot}`} label="parshiyot" />
-              <Stat value="∞" label="conversations" />
+              <Stat value={`${library.length}`} label="shelves" />
             </div>
           </div>
 
@@ -289,22 +288,10 @@ export default async function HomePage() {
               <ArrowRight className="h-3 w-3" />
             </Link>
           </div>
-          <div className="grid grid-cols-2 gap-3">
-            <Link
-              href="/study"
-              className="group flex flex-col justify-between rounded-2xl border border-line bg-surface p-5 transition hover:border-gold/40 hover:shadow-lift"
-            >
-              <LibraryBig className="h-5 w-5 text-olive" />
-              <div>
-                <div className="font-serif text-lg font-semibold text-ink">Chavruta</div>
-                <div className="mt-1 text-[11px] leading-5 text-muted">
-                  Two texts, side by side.
-                </div>
-              </div>
-            </Link>
+          <div className="grid gap-3">
             <Link
               href="/discover"
-              className="group flex flex-col justify-between rounded-2xl border border-line bg-surface p-5 transition hover:border-gold/40 hover:shadow-lift"
+              className="group flex h-full flex-col justify-between rounded-2xl border border-line bg-surface p-5 transition hover:border-gold/40 hover:shadow-lift"
             >
               <Sparkles className="h-5 w-5 text-gold" />
               <div>

@@ -2,7 +2,7 @@
   "name": "otzar",
   "version": "1.0.0",
   "private": true,
-  "description": "Otzar — a living Jewish library: Tanakh, Talmud, tikkun, and chavruta study in one place.",
+  "description": "Otzar — a living Jewish library: Tanakh, Talmud, tikkun, and daily learning in one place.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

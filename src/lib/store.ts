@@ -17,7 +17,6 @@ export const STORE_KEYS = {
   history: "otzar:history",
   settings: "otzar:settings",
   searches: "otzar:searches",
-  chavruta: "otzar:chavruta-notes",
 } as const;
 
 export const DEFAULT_SETTINGS: Settings = {

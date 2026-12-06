@@ -53,23 +53,6 @@ export interface TextData {
   heVersionTitle: string;
 }
 
-export interface CommentaryGroup {
-  title: string;
-  heTitle: string;
-  count: number;
-  ref: string;
-}
-
-export interface ConnectionGroup {
-  category: string;
-  count: number;
-}
-
-export interface CommentaryData {
-  groups: CommentaryGroup[];
-  connections: ConnectionGroup[];
-}
-
 export interface CalendarItem {
   title: string;
   heTitle: string;

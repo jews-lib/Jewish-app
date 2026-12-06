@@ -56,7 +56,7 @@ export default async function CategoryPage({
         heTitle={category.heTitle}
         description={
           category.description ||
-          `Browse the ${category.title} shelf — ${category.count.toLocaleString()} works, from primary texts to commentary and reference.`
+          `Browse the ${category.title} shelf — ${category.count.toLocaleString()} works, from primary texts to reference.`
         }
         actions={
           category.children.length > 0 ? (

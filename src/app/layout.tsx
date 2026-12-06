@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     template: "%s · Otzar",
   },
   description:
-    "Otzar brings Tanakh, Talmud, commentary, tikkun, daily learning, and chavruta study into one quiet, beautiful place. Powered by the open Sefaria library.",
+    "Otzar brings Tanakh, Talmud, tikkun, daily learning, and chavruta study into one quiet, beautiful place. Powered by the open Sefaria library.",
   keywords: [
     "Jewish library",
     "Tanakh",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Otzar — A Living Jewish Library",
     description:
-      "Tanakh, Talmud, commentary, tikkun, and chavruta study in one quiet place.",
+      "Tanakh, Talmud, tikkun, and chavruta study in one quiet place.",
     type: "website",
     siteName: "Otzar",
   },

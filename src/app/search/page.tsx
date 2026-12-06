@@ -20,7 +20,7 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Search",
   description:
-    "Search across Tanakh, Talmud, Midrash, Halakhah, and commentary in the Otzar library.",
+    "Search across Tanakh, Talmud, Midrash, and Halakhah in the Otzar library.",
 };
 
 const PAGE_SIZE = 20;
@@ -378,7 +378,7 @@ export default async function SearchPage({
               <div className="eyebrow">Refine</div>
               <p className="mt-2 text-xs leading-5 text-muted">
                 Search is literal. Use fewer words, try a Hebrew term, or open a
-                result and follow the commentary from there.
+                result and keep exploring from there.
               </p>
               <div className="mt-4 space-y-1.5">
                 {["Torah", "Talmud", "Midrash", "Halakhah"].map((shelf) => (

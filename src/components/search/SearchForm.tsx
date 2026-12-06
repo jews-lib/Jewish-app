@@ -12,7 +12,7 @@ const SUGGESTIONS = [
   "mercy",
   "Jerusalem",
   "teshuvah",
-  "Rashi",
+  "Mishnah",
   "light",
   "peace",
 ];

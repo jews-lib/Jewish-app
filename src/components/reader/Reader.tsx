@@ -7,7 +7,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Columns2,
-  MessageSquareText,
   Minus,
   NotebookPen,
   Plus,
@@ -23,7 +22,7 @@ import {
   useNotes,
   useSettings,
 } from "@/lib/store";
-import type { CommentaryData, LanguageMode, TextData } from "@/lib/types";
+import type { LanguageMode, TextData } from "@/lib/types";
 import {
   HIGHLIGHT_COLORS,
   slugify,
@@ -32,7 +31,6 @@ import {
   stripTeamim,
 } from "@/lib/text";
 import { BookmarkButton } from "@/components/BookmarkButton";
-import { CommentaryPanel } from "@/components/reader/CommentaryPanel";
 import { NotesPanel } from "@/components/reader/NotesPanel";
 
 const COLOR_KEYS = ["gold", "olive", "wine", "blue"] as const;
@@ -48,18 +46,11 @@ function displayHebrew(
   return value;
 }
 
-export function Reader({
-  text,
-  commentary,
-}: {
-  text: TextData;
-  commentary: CommentaryData;
-}) {
+export function Reader({ text }: { text: TextData }) {
   const { settings, updateSettings } = useSettings();
   const { items: highlights } = useHighlights();
   const { items: notes } = useNotes();
   const [layout, setLayout] = useState<"side" | "stacked">("side");
-  const [commentaryOpen, setCommentaryOpen] = useState(true);
   const [notesOpen, setNotesOpen] = useState(false);
   const [noteSegment, setNoteSegment] = useState<number | undefined>(undefined);
   const [progress, setProgress] = useState(0);
@@ -293,20 +284,6 @@ export function Reader({
 
           <button
             type="button"
-            onClick={() => setCommentaryOpen((open) => !open)}
-            className={cn(
-              "btn-ghost h-8 gap-1.5 px-3 py-1 text-[10px]",
-              commentaryOpen && "border-gold/40 bg-gold/5 text-gold"
-            )}
-            aria-pressed={commentaryOpen}
-          >
-            <MessageSquareText className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">Commentary</span>
-            <span className="text-[9px] opacity-70">{commentary.groups.length}</span>
-          </button>
-
-          <button
-            type="button"
             onClick={() => openNote(undefined)}
             className="btn-ghost h-8 gap-1.5 px-3 py-1 text-[10px]"
           >
@@ -348,12 +325,7 @@ export function Reader({
         </div>
       </div>
 
-      <div
-        className={cn(
-          "mt-6 grid gap-6",
-          commentaryOpen && "xl:grid-cols-[minmax(0,1fr)_340px]"
-        )}
-      >
+      <div className="mt-6 grid gap-6">
         <div className="min-w-0">
           <div
             className="reader-html"
@@ -499,15 +471,6 @@ export function Reader({
             from the open Sefaria library.
           </div>
         </div>
-
-        {commentaryOpen && (
-          <CommentaryPanel
-            key={text.ref}
-            commentary={commentary}
-            onClose={() => setCommentaryOpen(false)}
-            className="h-fit xl:sticky xl:top-[9.5rem]"
-          />
-        )}
       </div>
 
       <NotesPanel

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getCommentary, getText, SefariaError } from "@/lib/sefaria";
+import { getText, SefariaError } from "@/lib/sefaria";
 import { normalizeRef, refToTitle } from "@/lib/text";
 import { Reader } from "@/components/reader/Reader";
 
@@ -15,7 +15,7 @@ export async function generateMetadata({
   const title = refToTitle(raw) || raw;
   return {
     title,
-    description: `Read ${title} in Hebrew and English, with commentary, notes, and highlights — in the Otzar library.`,
+    description: `Read ${title} in Hebrew and English, with notes and highlights — in the Otzar library.`,
   };
 }
 
@@ -62,11 +62,8 @@ export default async function ReadPage({
   const reference = (ref || []).join("/");
 
   try {
-    const [text, commentary] = await Promise.all([
-      getText(reference),
-      getCommentary(reference),
-    ]);
-    return <Reader text={text} commentary={commentary} />;
+    const text = await getText(reference);
+    return <Reader text={text} />;
   } catch (error) {
     const message =
       error instanceof SefariaError

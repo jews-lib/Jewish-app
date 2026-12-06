@@ -26,7 +26,7 @@ export const revalidate = 1800;
 export const metadata = {
   title: "A living Jewish library",
   description:
-    "Read Tanakh, Talmud, and commentary; open the tikkun; learn with a chavruta; and follow the daily page — all in one quiet place.",
+    "Read Tanakh and Talmud; open the tikkun; learn with a chavruta; and follow the daily page — all in one quiet place.",
 };
 
 function Stat({ value, label }: { value: string; label: string }) {
@@ -131,9 +131,8 @@ export default async function HomePage() {
               <span className="italic text-gold">learning</span> and connection.
             </h1>
             <p className="mt-5 max-w-lg text-sm leading-6 text-muted sm:text-base">
-              Tanakh, Talmud, and centuries of commentary; a faithful tikkun;
-              daily learning; and a chavruta beside you. One quiet place to
-              open the page.
+              Tanakh and Talmud; a faithful tikkun; daily learning; and a
+              chavruta beside you. One quiet place to open the page.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link href="/library" className="btn-primary">

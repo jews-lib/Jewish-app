@@ -39,22 +39,22 @@ const PRESETS = [
   {
     label: "Creation",
     a: "Genesis 1",
-    b: "Rashi on Genesis 1:1:1",
+    b: "Psalms 104",
   },
   {
     label: "The Akedah",
     a: "Genesis 22",
-    b: "Rashi on Genesis 22:1:1",
+    b: "Genesis 21",
   },
   {
     label: "The Golden Rule",
     a: "Shabbat 31a",
-    b: "Rashi on Shabbat 31a:1",
+    b: "Leviticus 19",
   },
   {
     label: "The Shema",
     a: "Deuteronomy 6",
-    b: "Rashi on Deuteronomy 6:4:1",
+    b: "Deuteronomy 11",
   },
   {
     label: "Psalms",

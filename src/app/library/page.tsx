@@ -136,7 +136,7 @@ export default function LibraryPage() {
           {
             icon: BookOpen,
             title: "Read side by side",
-            description: "Hebrew and English, with commentary in the margins.",
+            description: "Hebrew and English, side by side.",
             href: "/read/Genesis.1",
           },
           {

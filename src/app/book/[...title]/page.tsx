@@ -74,15 +74,6 @@ export default async function BookPage({
   const sefariaHref = `https://www.sefaria.org/${encodeURIComponent(
     book.title.replace(/\s+/g, "_")
   )}`;
-  const pairedTitle = book.title.match(/\s+on\s+(.+)$/)?.[1]?.trim();
-  const pairedBook = pairedTitle ? findBookByTitle(pairedTitle) : null;
-  const partnerRef = !hasSectionIndex
-    ? ""
-    : pairedBook
-      ? `${pairedBook.title}.${firstSection}`
-      : isDaf
-        ? `Rashi on ${book.title} ${firstSection}:1`
-        : startRef;
   const sectionLabels: Record<string, [string, string]> = {
     Daf: ["Dapim", "Daf"],
     Chapter: ["Chapters", "Chapter"],
@@ -271,11 +262,9 @@ export default async function BookPage({
                   Find a section
                 </Link>
               )}
-              {partnerRef && (
+              {startRef && (
                 <Link
-                  href={`/study?a=${encodeURIComponent(startRef)}&b=${encodeURIComponent(
-                    partnerRef
-                  )}`}
+                  href={`/study?a=${encodeURIComponent(startRef)}`}
                   className="nav-link bg-surface2/50"
                 >
                   <Users className="h-4 w-4 text-gold" />

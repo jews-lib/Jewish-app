@@ -112,22 +112,6 @@ export const SEEDS: RecommendationSeed[] = [
     reason: "The Talmud's most debated story about debate.",
   },
   {
-    ref: "Rashi on Genesis 1:1:1",
-    title: "Rashi on the First Verse",
-    heTitle: "רש״י על בראשית",
-    category: "Commentary",
-    description: "Why does the Torah begin with creation rather than the first commandment?",
-    reason: "Meet the commentator every learner meets first.",
-  },
-  {
-    ref: "Ramban on Genesis 1:1:1",
-    title: "Ramban on the First Verse",
-    heTitle: "רמב״ן על בראשית",
-    category: "Commentary",
-    description: "A mystical reading of the opening word, from Nachmanides.",
-    reason: "A deeper, stranger reading of the beginning.",
-  },
-  {
     ref: "Mishneh Torah, Foundations of the Torah 1",
     title: "Maimonides on the Foundations",
     heTitle: "משנה תורה, יסודי התורה",
@@ -148,7 +132,7 @@ export const SEEDS: RecommendationSeed[] = [
     title: "The Opening of the Zohar",
     heTitle: "זוהר",
     category: "Kabbalah",
-    description: "A mystical commentary on the first words of Torah.",
+    description: "A mystical reading of the first words of Torah.",
     reason: "A first taste of the Kabbalah.",
   },
   {

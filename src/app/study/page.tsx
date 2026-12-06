@@ -8,7 +8,7 @@ import { Chavruta } from "@/components/study/Chavruta";
 export const metadata = {
   title: "Chavruta",
   description:
-    "Study two sources side by side — Torah and commentary, Talmud and Rashi, psalm and psalm — with shared notes.",
+    "Study two sources side by side — a law and a story, a psalm and its answer, two voices in conversation — with shared notes.",
 };
 
 export default async function StudyPage({
@@ -18,7 +18,7 @@ export default async function StudyPage({
 }) {
   const { a, b } = await searchParams;
   const refA = (a || "").trim() || "Genesis 1";
-  const refB = (b || "").trim() || "Rashi on Genesis 1:1:1";
+  const refB = (b || "").trim() || "Psalms 104";
 
   const [resultA, resultB] = await Promise.allSettled([
     getText(refA),
@@ -36,7 +36,7 @@ export default async function StudyPage({
         eyebrow="Chavruta · חברותא"
         title="Two sources, one conversation."
         heTitle="חברותא"
-        description="Set two texts beside each other — Torah and Rashi, Talmud and Tosafot, a psalm and its answer — and let them speak. Change either side at any time; keep your questions in the shared notes below."
+        description="Set two texts beside each other — a law and its narrative, a psalm and its answer, two voices across the centuries — and let them speak. Change either side at any time; keep your questions in the shared notes below."
         actions={
           <>
             <Link href="/library" className="btn-ghost">
@@ -55,13 +55,12 @@ export default async function StudyPage({
         <Users className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
         <p className="text-xs leading-5 text-muted">
           <span className="font-medium text-ink">A note on pairing.</span> A
-          classic chavruta reads the primary text with its commentary, then
-          argues with both. Try{" "}
+          chavruta pairs two voices and lets each illuminate the other. Try{" "}
           <Link
-            href="/study?a=Berakhot%202a&b=Rashi%20on%20Berakhot%202a%3A1"
+            href="/study?a=Genesis%201&b=Psalms%20104"
             className="font-medium text-gold hover:underline"
           >
-            Berakhot 2a with Rashi
+            Genesis 1 with Psalms 104
           </Link>{" "}
           — or set any two references you like.
         </p>

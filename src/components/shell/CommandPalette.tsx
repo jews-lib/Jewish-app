@@ -31,7 +31,7 @@ const QUICK_LINKS = [
   { href: "/discover", label: "Discover something new", he: "גילוי" },
 ];
 
-const SUGGESTIONS = ["light", "Shabbat", "mercy", "Jerusalem", "teshuvah", "Rashi"];
+const SUGGESTIONS = ["light", "Shabbat", "mercy", "Jerusalem", "teshuvah", "Mishnah"];
 
 export function CommandPalette({
   open,

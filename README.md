@@ -1,8 +1,8 @@
 # Otzar · אוצר
 
 A living Jewish library for learning and connection. Otzar brings Tanakh, Talmud,
-commentary, a faithful tikkun, daily learning, and chavruta study into one quiet
-place — inspired by [Sefaria](https://www.sefaria.org.il), [tikkun.io](https://tikkun.io),
+a faithful tikkun, daily learning, and chavruta study into one quiet place —
+inspired by [Sefaria](https://www.sefaria.org.il), [tikkun.io](https://tikkun.io),
 and [The Mercava](https://www.themercava.com/app/).
 
 ## What’s inside
@@ -12,8 +12,7 @@ and [The Mercava](https://www.themercava.com/app/).
 - **Library** — browse 6,610 Sefaria books across 14 top-level categories, with
   chapter and daf grids.
 - **Reader** — Hebrew and English side by side or stacked, with nikkud and
-  teamim toggles, font sizing, per-verse highlights and notes, bookmarks, and a
-  commentary panel.
+  teamim toggles, font sizing, per-verse highlights and notes, and bookmarks.
 - **Tikkun** — all 245 tikkun pages, the 54 parshiyot, aliyah markers, ketiv/kri,
   nikkud/teamim, wrap and sizing controls, keyboard page navigation, and print.
 - **Chavruta** — two independent panes, each with its own reference, language,
@@ -31,7 +30,7 @@ and [The Mercava](https://www.themercava.com/app/).
 
 - Next.js 16 (App Router) and React 19
 - TypeScript and Tailwind CSS 3
-- Sefaria’s open API for texts, links, calendar, search, and shapes
+- Sefaria’s open API for texts, calendar, search, and shapes
 - Hebcal for holiday and month data
 - tikkun.io page JSON for the tikkun layout
 - Local-first personalization with `localStorage` — no account, no cloud
@@ -72,7 +71,7 @@ site data clears the library; export from **Saved** first if you want a copy.
 
 ## Attribution
 
-- Texts, translations, commentary, and search from the open
+- Texts, translations, and search from the open
   [Sefaria](https://www.sefaria.org) library.
 - Tikkun page layout from [tikkun.io](https://tikkun.io) (MIT), sourced from
   Sefaria.

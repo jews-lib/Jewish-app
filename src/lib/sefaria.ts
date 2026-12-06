@@ -3,9 +3,6 @@ import { normalizeRef, refToTitle, stripHtml, truncate } from "./text";
 import type {
   CalendarData,
   CalendarItem,
-  CommentaryData,
-  CommentaryGroup,
-  ConnectionGroup,
   SearchResponse,
   TextData,
   TextSegment,
@@ -107,7 +104,7 @@ export async function getText(rawRef: string): Promise<TextData> {
   if (!ref) throw new SefariaError("A text reference is required.", 400);
 
   const json = await fetchJson<RawTextResponse>(
-    `/api/texts/${encodeURIComponent(ref)}?context=0&commentary=0&pad=0`,
+    `/api/texts/${encodeURIComponent(ref)}?context=0&pad=0`,
     86_400,
     20_000
   );
@@ -165,112 +162,6 @@ export async function getText(rawRef: string): Promise<TextData> {
     versionTitle: json.versionTitle || "Sefaria",
     heVersionTitle: json.heVersionTitle || "Sefaria",
   };
-}
-
-const linkCache = new Map<string, { expires: number; data: CommentaryData }>();
-
-const COMMENTARY_RANK = [
-  "Rashi",
-  "Ramban",
-  "Ibn Ezra",
-  "Sforno",
-  "Rashbam",
-  "Or HaChaim",
-  "Kli Yakar",
-  "Tosafot",
-  "Tosafos",
-  "Maharsha",
-  "Ritva",
-  "Ran",
-  "Meiri",
-  "Rosh",
-  "Rif",
-  "Bartenura",
-  "Mishnah Berurah",
-  "Steinsaltz",
-  "Malbim",
-  "Radak",
-  "Metzudat David",
-  "Metzudat Zion",
-];
-
-function rankCommentary(title: string): number {
-  const index = COMMENTARY_RANK.findIndex((name) => title.includes(name));
-  return index === -1 ? 99 : index;
-}
-
-interface RawLink {
-  ref?: string;
-  index_title?: string;
-  heIndexTitle?: string;
-  category?: string;
-  type?: string;
-  collectiveTitle?: { en?: string; he?: string };
-  sourceHasEn?: boolean;
-}
-
-export async function getCommentary(rawRef: string): Promise<CommentaryData> {
-  const ref = normalizeRef(rawRef);
-  if (!ref) return { groups: [], connections: [] };
-
-  const cached = linkCache.get(ref);
-  if (cached && cached.expires > Date.now()) return cached.data;
-
-  let links: RawLink[] = [];
-  try {
-    // Filtering to Commentary keeps this response under Next's 2 MB data-cache
-    // limit; the unfiltered chapter link graph can exceed 8 MB on large books.
-    const response = await fetchJson<RawLink[] | { error?: string }>(
-      `/api/links/${encodeURIComponent(ref)}?with_text=0&category=Commentary`,
-      604_800,
-      22_000
-    );
-    if (Array.isArray(response)) links = response;
-  } catch {
-    return { groups: [], connections: [] };
-  }
-
-  const groups = new Map<string, CommentaryGroup>();
-  const connections = new Map<string, number>();
-
-  for (const link of links) {
-    const category = link.category || "Other";
-    if (category !== "Commentary" && link.type !== "commentary") {
-      connections.set(category, (connections.get(category) || 0) + 1);
-      continue;
-    }
-    const title = link.index_title || link.collectiveTitle?.en || "";
-    if (!title) continue;
-    const existing = groups.get(title);
-    if (existing) {
-      existing.count += 1;
-    } else {
-      groups.set(title, {
-        title,
-        heTitle: link.heIndexTitle || link.collectiveTitle?.he || "",
-        count: 1,
-        ref: link.ref || "",
-      });
-    }
-  }
-
-  const data: CommentaryData = {
-    groups: [...groups.values()]
-      .sort(
-        (a, b) =>
-          rankCommentary(a.title) - rankCommentary(b.title) ||
-          b.count - a.count ||
-          a.title.localeCompare(b.title)
-      )
-      .slice(0, 30),
-    connections: [...connections.entries()]
-      .map(([category, count]) => ({ category, count }))
-      .sort((a, b) => b.count - a.count)
-      .slice(0, 8),
-  };
-
-  linkCache.set(ref, { expires: Date.now() + 6 * 60 * 60 * 1000, data });
-  return data;
 }
 
 interface RawCalendarItem {

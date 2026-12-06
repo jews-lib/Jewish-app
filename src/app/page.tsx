@@ -12,7 +12,6 @@ import { getCalendar } from "@/lib/sefaria";
 import { getLibrary, getLibraryStats } from "@/lib/library";
 import { quoteForDate } from "@/lib/recommendations";
 import { aliyahLabel } from "@/lib/text";
-import { Recommendations } from "@/components/home/Recommendations";
 import { HebrewDate } from "@/components/HebrewDate";
 import parshiyot from "@/data/parshiyot.json";
 import type { CalendarData, CalendarItem } from "@/lib/types";
@@ -298,8 +297,6 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
-
-      <Recommendations />
 
       <footer className="flex flex-col items-center justify-between gap-3 border-t border-line pt-6 text-[11px] text-muted sm:flex-row">
         <span>

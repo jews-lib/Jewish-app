@@ -2,7 +2,12 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-@theme {
+/*
+  Use `inline` because these tokens reference other CSS variables (`--c-*` and
+  the next/font variables). Without it, utilities resolve the values once on
+  `:root` instead of following the `.dark` palette.
+*/
+@theme inline {
   --color-background: rgb(var(--c-bg));
   --color-surface: rgb(var(--c-surface));
   --color-surface2: rgb(var(--c-surface2));
@@ -26,11 +31,7 @@
     0 1px 2px rgb(20 24 18 / 0.04), 0 12px 32px -18px rgb(20 24 18 / 0.18);
   --shadow-lift:
     0 2px 4px rgb(20 24 18 / 0.05), 0 24px 48px -24px rgb(20 24 18 / 0.28);
-  --shadow-inset: inset 0 1px 0 rgb(255 255 255 / 0.35);
 
-  --background-image-paper-grain:
-    radial-gradient(rgb(var(--c-gold) / 0.055) 0.7px, transparent 0.7px),
-    radial-gradient(rgb(var(--c-ink) / 0.025) 0.7px, transparent 0.7px);
   --background-image-hero-glow:
     radial-gradient(
       ellipse 80% 60% at 70% 0%,
@@ -43,12 +44,9 @@
       transparent 60%
     );
 
-  --background-size-grain: 18px 18px, 24px 24px;
-
   --animate-fade-up: fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
   --animate-fade-in: fade-in 0.4s ease both;
   --animate-shimmer: shimmer 1.8s linear infinite;
-  --animate-soft-pulse: soft-pulse 2.8s ease-in-out infinite;
 
   --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
 
@@ -78,139 +76,6 @@
       background-position: 700px 0;
     }
   }
-  @keyframes soft-pulse {
-    0%,
-    100% {
-      opacity: 0.55;
-    }
-    50% {
-      opacity: 1;
-    }
-  }
-}
-
-/*
-  The default border color has changed to `currentcolor` in Tailwind CSS v4,
-  so we've added these compatibility styles to make sure everything still
-  looks the same as it did with Tailwind CSS v3.
-
-  If we ever want to remove these styles, we need to add an explicit border
-  color utility to any element that depends on these defaults.
-*/
-@layer base {
-  *,
-  ::after,
-  ::before,
-  ::backdrop,
-  ::file-selector-button {
-    border-color: var(--color-gray-200, currentcolor);
-  }
-}
-
-@utility card {
-  @apply rounded-2xl border border-line bg-surface shadow-card;
-}
-
-@utility card-hover {
-  @apply transition-all duration-300 ease-silk hover:-translate-y-0.5 hover:border-gold/40 hover:shadow-lift;
-}
-
-@utility btn {
-  @apply inline-flex items-center justify-center gap-2 rounded-full text-sm font-medium transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-50;
-}
-
-@utility btn-primary {
-  @apply btn bg-ink px-5 py-2.5 text-background shadow-xs hover:bg-ink/90 hover:shadow-md active:scale-[0.99];
-}
-
-@utility btn-gold {
-  @apply btn bg-gold px-5 py-2.5 text-white shadow-xs hover:bg-gold/90 hover:shadow-md active:scale-[0.99];
-}
-
-@utility btn-ghost {
-  @apply btn border border-line bg-transparent px-4 py-2 text-ink hover:border-gold/50 hover:bg-surface2/70;
-}
-
-@utility btn-quiet {
-  @apply btn px-3 py-2 text-muted hover:bg-surface2 hover:text-ink;
-}
-
-@utility btn-icon {
-  @apply inline-flex h-9 w-9 items-center justify-center rounded-full text-muted transition-colors hover:bg-surface2 hover:text-ink;
-}
-
-@utility chip {
-  @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-3 py-1 text-xs font-medium text-muted;
-}
-
-@utility input {
-  @apply w-full rounded-xl border border-line bg-surface px-4 py-2.5 text-sm text-ink placeholder:text-muted/70 transition focus:border-gold/60 focus:outline-hidden focus:ring-2 focus:ring-gold/15;
-}
-
-@utility eyebrow {
-  @apply text-[11px] font-semibold uppercase tracking-[0.22em] text-gold;
-}
-
-@utility section-title {
-  @apply font-serif text-3xl font-semibold leading-tight text-ink sm:text-4xl;
-}
-
-@utility section-sub {
-  @apply mt-2 max-w-2xl text-sm leading-6 text-muted;
-}
-
-@utility paper {
-  @apply bg-surface;
-  background-image:
-    radial-gradient(rgb(var(--c-gold) / 0.04) 0.7px, transparent 0.7px),
-    radial-gradient(rgb(var(--c-ink) / 0.02) 0.7px, transparent 0.7px);
-  background-size:
-    18px 18px,
-    24px 24px;
-}
-
-@utility gold-rule {
-  @apply h-px w-full bg-linear-to-r from-transparent via-gold/45 to-transparent;
-}
-
-@utility nav-link {
-  @apply flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-muted transition-all duration-200 hover:bg-surface2 hover:text-ink;
-}
-
-@utility nav-link-active {
-  @apply bg-surface2 text-ink shadow-xs;
-}
-
-@utility nav-icon {
-  .nav-link-active & {
-    @apply text-gold;
-  }
-}
-
-@utility skeleton {
-  @apply relative overflow-hidden rounded-xl bg-surface2/70;
-  background-image: linear-gradient(
-    90deg,
-    transparent,
-    rgb(var(--c-surface) / 0.7),
-    transparent
-  );
-  background-size: 700px 100%;
-  background-repeat: no-repeat;
-  animation: shimmer 1.8s linear infinite;
-}
-
-@utility hide-scrollbar {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-  &::-webkit-scrollbar {
-    display: none;
-  }
-}
-
-@utility content-auto {
-  content-visibility: auto;
-  contain-intrinsic-size: 1px 600px;
 }
 
 @layer base {
@@ -242,6 +107,15 @@
     --c-wine: 190 120 112;
     --c-blue: 136 166 186;
     color-scheme: dark;
+  }
+
+  /* Tailwind v4 defaults bare borders to currentColor; use the themed line. */
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: rgb(var(--c-line));
   }
 
   * {
@@ -291,9 +165,7 @@
     border: 3px solid transparent;
     background-clip: content-box;
   }
-}
 
-@layer base {
   h1,
   h2,
   h3,
@@ -323,193 +195,205 @@
   }
 }
 
-/* ---------- Reader text ---------- */
-.reader-html {
-  line-height: 1.9;
-}
-.reader-html .footnote {
-  display: none;
-}
-.reader-html .footnote-marker {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 1rem;
-  height: 1rem;
-  margin-inline-start: 0.15rem;
-  border-radius: 999px;
-  background: rgb(var(--c-gold) / 0.14);
-  color: rgb(var(--c-gold));
-  font-family: var(--font-sans);
-  font-size: 0.58rem;
-  font-weight: 700;
-  vertical-align: super;
-  line-height: 1;
-}
-.reader-html sup {
-  font-size: 0.65em;
-}
-.reader-html .poetry {
-  display: block;
-  padding-inline-start: 1.25rem;
-}
-.reader-html .indentAll {
-  padding-inline-start: 1.25rem;
-}
-.reader-html .mam-spi-pe {
-  display: inline-block;
-  margin-inline-start: 0.35rem;
-  color: rgb(var(--c-gold));
-  font-size: 0.72em;
-  font-weight: 600;
-  opacity: 0.8;
-}
-.reader-html big {
-  font-size: 1.15em;
-  font-weight: 600;
-}
-.reader-html small {
-  font-size: 0.7em;
-}
-.reader-html br {
-  line-height: 1.6;
-}
-.reader-html b,
-.reader-html strong {
-  font-weight: 700;
-}
-.reader-html i,
-.reader-html em {
-  font-style: italic;
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full text-sm font-medium transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-50;
 }
 
-.hebrew-text {
-  font-family: var(--font-hebrew), var(--font-torah), serif;
-  direction: rtl;
-  text-align: right;
-  line-height: 1.95;
-}
-.torah-text {
-  font-family: var(--font-torah), var(--font-hebrew), serif;
-  direction: rtl;
-  text-align: right;
+@utility btn-primary {
+  @apply btn bg-ink px-5 py-2.5 text-background shadow-xs hover:bg-ink/90 hover:shadow-md active:scale-[0.99];
 }
 
-/* ---------- Tikkun ---------- */
-.tikkun-sheet {
-  --tikkun-size: 21px;
-  background-color: #fbf5e6;
-  background-image:
-    radial-gradient(rgb(120 91 47 / 0.05) 0.7px, transparent 0.7px),
-    linear-gradient(90deg, rgb(120 91 47 / 0.035), transparent 8%, transparent 92%, rgb(120 91 47 / 0.035));
-  background-size: 14px 14px, 100% 100%;
-  color: #241f17;
-  border: 1px solid #d8c7a2;
-  box-shadow:
-    0 1px 0 rgb(255 255 255 / 0.7) inset,
-    0 0 0 6px rgb(120 91 47 / 0.035),
-    0 20px 45px -24px rgb(40 31 16 / 0.45);
-}
-.dark .tikkun-sheet {
-  background-color: #e9dfc7;
-  color: #241f17;
-  border-color: #b9a578;
-  box-shadow:
-    0 1px 0 rgb(255 255 255 / 0.5) inset,
-    0 0 0 6px rgb(0 0 0 / 0.12),
-    0 20px 45px -20px rgb(0 0 0 / 0.6);
-}
-.tikkun-line {
-  font-family: var(--font-torah), var(--font-hebrew), serif;
-  font-size: var(--tikkun-size);
-  line-height: 1.9;
-  white-space: nowrap;
-  letter-spacing: 0.005em;
-  direction: rtl;
-}
-.tikkun-line-scroll {
-  font-family: var(--font-torah), var(--font-hebrew), serif;
-  font-size: calc(var(--tikkun-size) * 0.94);
-  line-height: 1.9;
-  white-space: nowrap;
-  letter-spacing: 0.01em;
-  direction: rtl;
-}
-.tikkun-aliyah {
-  position: absolute;
-  top: 0.28em;
-  left: -0.35rem;
-  transform: translateX(-100%);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.25rem;
-  border-radius: 999px;
-  background: #f0e3c5;
-  border: 1px solid #cdb98d;
-  color: #6d5124;
-  padding: 0.08rem 0.42rem;
-  font-family: var(--font-hebrew), serif;
-  font-size: 0.55em;
-  line-height: 1.5;
-  white-space: nowrap;
-  box-shadow: 0 1px 0 rgb(255 255 255 / 0.55) inset;
-}
-.tikkun-petucha {
-  display: block;
-  height: 0.65em;
-}
-.tikkun-aliyah-static {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 999px;
-  background: #f0e3c5;
-  border: 1px solid #cdb98d;
-  color: #6d5124;
-  padding: 0.04rem 0.28rem;
-  font-family: var(--font-hebrew), serif;
-  font-size: 9px;
-  line-height: 1.4;
-  white-space: nowrap;
-  box-shadow: 0 1px 0 rgb(255 255 255 / 0.55) inset;
-}
-.tikkun-sheet ::selection {
-  background: rgb(160 124 66 / 0.22);
-}
-.tikkun-column-divider {
-  background: linear-gradient(to bottom, transparent, #c8b489 8%, #c8b489 92%, transparent);
-  width: 1px;
-  opacity: 0.55;
+@utility btn-gold {
+  @apply btn bg-gold px-5 py-2.5 text-white shadow-xs hover:bg-gold/90 hover:shadow-md active:scale-[0.99];
 }
 
-/* ---------- Misc ---------- */
-.ornament {
-  color: rgb(var(--c-gold));
-  opacity: 0.65;
+@utility btn-ghost {
+  @apply btn border border-line bg-transparent px-4 py-2 text-ink hover:border-gold/50 hover:bg-surface2/70;
 }
-.hero-pattern {
-  background-image:
-    radial-gradient(ellipse 80% 70% at 75% 10%, rgb(var(--c-gold) / 0.18), transparent 60%),
-    radial-gradient(ellipse 60% 60% at 10% 90%, rgb(var(--c-olive) / 0.14), transparent 60%);
+
+@utility btn-icon {
+  @apply inline-flex h-9 w-9 items-center justify-center rounded-full text-muted transition-colors hover:bg-surface2 hover:text-ink;
 }
-.glass {
-  background: rgb(var(--c-surface) / 0.78);
-  backdrop-filter: blur(14px) saturate(1.1);
+
+@utility chip {
+  @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-3 py-1 text-xs font-medium text-muted;
 }
-.drop-cap::first-letter {
-  float: left;
-  font-family: var(--font-serif);
-  font-size: 3.4rem;
-  line-height: 0.85;
-  padding-right: 0.5rem;
-  padding-top: 0.2rem;
-  color: rgb(var(--c-gold));
+
+@utility input {
+  @apply w-full rounded-xl border border-line bg-surface px-4 py-2.5 text-sm text-ink placeholder:text-muted/70 transition focus:border-gold/60 focus:outline-hidden focus:ring-2 focus:ring-gold/15;
+}
+
+@utility eyebrow {
+  @apply text-[11px] font-semibold uppercase tracking-[0.22em] text-gold;
+}
+
+@utility nav-link {
+  @apply flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-muted transition-all duration-200 hover:bg-surface2 hover:text-ink;
+}
+
+@utility nav-link-active {
+  @apply bg-surface2 text-ink shadow-xs;
+}
+
+@utility nav-icon {
+  .nav-link-active & {
+    @apply text-gold;
+  }
+}
+
+@utility skeleton {
+  @apply relative overflow-hidden rounded-xl bg-surface2/70 animate-shimmer;
+  background-image: linear-gradient(
+    90deg,
+    transparent,
+    rgb(var(--c-surface) / 0.7),
+    transparent
+  );
+  background-size: 700px 100%;
+  background-repeat: no-repeat;
+}
+
+@layer components {
+  /* ---------- Reader text ---------- */
+  .reader-html {
+    line-height: 1.9;
+  }
+  .reader-html .footnote {
+    display: none;
+  }
+  .reader-html .footnote-marker {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1rem;
+    height: 1rem;
+    margin-inline-start: 0.15rem;
+    border-radius: 999px;
+    background: rgb(var(--c-gold) / 0.14);
+    color: rgb(var(--c-gold));
+    font-family: var(--font-inter), system-ui, sans-serif;
+    font-size: 0.58rem;
+    font-weight: 700;
+    vertical-align: super;
+    line-height: 1;
+  }
+  .reader-html sup {
+    font-size: 0.65em;
+  }
+  .reader-html .poetry {
+    display: block;
+    padding-inline-start: 1.25rem;
+  }
+  .reader-html .indentAll {
+    padding-inline-start: 1.25rem;
+  }
+  .reader-html .mam-spi-pe {
+    display: inline-block;
+    margin-inline-start: 0.35rem;
+    color: rgb(var(--c-gold));
+    font-size: 0.72em;
+    font-weight: 600;
+    opacity: 0.8;
+  }
+  .reader-html big {
+    font-size: 1.15em;
+    font-weight: 600;
+  }
+  .reader-html small {
+    font-size: 0.7em;
+  }
+  .reader-html br {
+    line-height: 1.6;
+  }
+  .reader-html b,
+  .reader-html strong {
+    font-weight: 700;
+  }
+  .reader-html i,
+  .reader-html em {
+    font-style: italic;
+  }
+
+  .hebrew-text {
+    font-family: var(--font-frank-ruhl), var(--font-noto-serif-hebrew), serif;
+    direction: rtl;
+    text-align: right;
+    line-height: 1.95;
+  }
+
+  /* ---------- Tikkun ---------- */
+  .tikkun-sheet {
+    --tikkun-size: 21px;
+    background-color: #fbf5e6;
+    background-image:
+      radial-gradient(rgb(120 91 47 / 0.05) 0.7px, transparent 0.7px),
+      linear-gradient(
+        90deg,
+        rgb(120 91 47 / 0.035),
+        transparent 8%,
+        transparent 92%,
+        rgb(120 91 47 / 0.035)
+      );
+    background-size: 14px 14px, 100% 100%;
+    color: #241f17;
+    border: 1px solid #d8c7a2;
+    box-shadow:
+      0 1px 0 rgb(255 255 255 / 0.7) inset,
+      0 0 0 6px rgb(120 91 47 / 0.035),
+      0 20px 45px -24px rgb(40 31 16 / 0.45);
+  }
+  .dark .tikkun-sheet {
+    background-color: #e9dfc7;
+    color: #241f17;
+    border-color: #b9a578;
+    box-shadow:
+      0 1px 0 rgb(255 255 255 / 0.5) inset,
+      0 0 0 6px rgb(0 0 0 / 0.12),
+      0 20px 45px -20px rgb(0 0 0 / 0.6);
+  }
+  .tikkun-line {
+    font-family: var(--font-noto-serif-hebrew), var(--font-frank-ruhl), serif;
+    font-size: var(--tikkun-size);
+    line-height: 1.9;
+    white-space: nowrap;
+    letter-spacing: 0.005em;
+    direction: rtl;
+  }
+  .tikkun-aliyah-static {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: #f0e3c5;
+    border: 1px solid #cdb98d;
+    color: #6d5124;
+    padding: 0.04rem 0.28rem;
+    font-family: var(--font-frank-ruhl), serif;
+    font-size: 9px;
+    line-height: 1.4;
+    white-space: nowrap;
+    box-shadow: 0 1px 0 rgb(255 255 255 / 0.55) inset;
+  }
+  .tikkun-sheet ::selection {
+    background: rgb(160 124 66 / 0.22);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 @media print {
-  .no-print {
-    display: none !important;
-  }
   body {
     background: white !important;
   }

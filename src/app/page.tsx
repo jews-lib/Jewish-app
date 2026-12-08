@@ -297,22 +297,6 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
-
-      <footer className="flex flex-col items-center justify-between gap-3 border-t border-line pt-6 text-[11px] text-muted sm:flex-row">
-        <span>
-          Otzar is a reading room built on the open{" "}
-          <a
-            href="https://www.sefaria.org"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-medium text-gold hover:underline"
-          >
-            Sefaria
-          </a>{" "}
-          library.
-        </span>
-        <span>Tikkun layout from tikkun.io · Made for learning.</span>
-      </footer>
     </div>
   );
 }
